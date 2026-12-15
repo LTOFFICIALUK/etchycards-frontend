@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/etchy/coins", "destination": "https://api.etchy.fun/api/coins?sort=mcap&limit=24" }
+  ],
+  "headers": [
+    { "source": "/etchy/coins", "headers": [{ "key": "Cache-Control", "value": "public, s-maxage=60, stale-while-revalidate=300" }] }
+  ]
+}
