@@ -2,5 +2,5 @@
 window.BANDS = {
   api: 'https://bands-server-production.up.railway.app',
   ca: '',
-  x: ''
+  x: 'etchydotcards'
 };
